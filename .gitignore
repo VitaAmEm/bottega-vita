@@ -1,0 +1,7 @@
+# Publicē tikai lapu un atlasītās bildes; oriģinālfoto paliek tikai datorā
+*
+!.gitignore
+!index.html
+!kolaza-mazs.jpg
+!images/
+!images/**

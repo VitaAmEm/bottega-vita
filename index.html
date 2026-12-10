@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bottega Vita gleznas</title>
+<meta name="claude:search" content="Ziemassvētku tirdziņa lapa ģimenes gleznu darbnīcai itāļu vintage stilā. Apmeklētājs apskata eļļas, pasteļa un akvareļa darbus zeltītos rāmjos, atver tos palielinātus un uzzina par darbiem uz pasūtījumu. Līdzīga vecam itāļu galerijas katalogam vai salona izstādei.">
+<meta name="description" content="Bottega Vita — ģimenes gleznu darbnīca. Eļļa, pastelis un akvarelis: oriģināli, reprodukcijas un darbi uz pasūtījumu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm, unhurried invitation from a family studio; hushed, elegant, generous with air
+   IDEA an old Florentine bottega's exhibition catalogue: a salon wall of gilded frames, Roman lettering, ink rules
+   PICTURE a salon hang of framed works across the first screen, each frame holding a photo or a painted Tuscan scene
+   COLOUR ivory paper ground, sepia ink, Venetian red bands, burnished gold frames; night is a walnut gallery
+   TYPE Cinzel + Pinyon Script for the mark, Cormorant Garamond display, EB Garamond text
+   LAYOUT laptop: name and intro across the top, the salon wall full width beneath; phone: name, wall in 2 columns, text */
+:root{color-scheme:light dark;--bg:light-dark(#f3eadb,#1b130d);--paper:light-dark(#fbf6ec,#241a12);--ink:light-dark(#2a1b12,#f1e6d3);--muted:light-dark(#6a5242,#bfae97);--rosso:light-dark(#8a2a1d,#e07a63);--oro:light-dark(#9a7228,#d8b466);--rule:light-dark(#cdb898,#4a3a2b);--deep:#5e1a12;--walnut:#2a1b12}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px)}
+h3{font-size:24px}
+p{margin:0 0 1em}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.it{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--oro);font-size:22px}
+.rule{border:0;height:5px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:18px 0 26px;max-width:220px}
+.fleuron{color:var(--oro);font-size:26px;line-height:1}
+nav{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:10px max(5vw,16px)}
+@media(min-width:900px){nav{position:sticky;top:0}}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.logo b{font:600 17px "Cinzel",serif;letter-spacing:.14em}
+.logo i{font:32px/1 "Pinyon Script",cursive;color:var(--rosso);font-style:normal}
+.links{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:17px}
+.links a{text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}
+.links a:hover,.links a:focus-visible{border-color:var(--rosso);outline:0}
+.hero{padding-bottom:clamp(24px,3vw,44px)}
+.head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px 6vw;align-items:end;margin-bottom:clamp(26px,3.5vw,48px)}
+.mark{display:flex;flex-direction:column}
+.mark b{font:600 clamp(26px,4vw,46px)/1 "Cinzel",serif;letter-spacing:.2em}
+.mark i{font:clamp(84px,13vw,170px)/.8 "Pinyon Script",cursive;color:var(--rosso);font-style:normal;margin:4px 0 0 clamp(30px,6vw,90px)}
+.head p{font-size:19px;max-width:34em}
+.head .it{display:block;margin-bottom:8px}
+.wall{display:grid;grid-template-columns:1fr 1.5fr .95fr 1.25fr;gap:clamp(14px,2.4vw,34px);align-items:center}
+.wall .frame:nth-child(odd){transform:translateY(-10px)}
+.frame{position:relative;padding:clamp(7px,1vw,14px);background:linear-gradient(135deg,#6f4f17,#e2c26f 28%,#9a7226 52%,#f1d98e 74%,#6f4f17);box-shadow:inset 0 0 0 1px #4d350e,inset 0 0 0 4px rgba(255,240,190,.35),0 14px 22px -12px rgba(30,15,5,.7)}
+.frame .in{position:relative;overflow:hidden;background:#efe6d3;box-shadow:inset 0 0 0 2px rgba(60,40,10,.45);aspect-ratio:var(--r,4/5)}
+.frame.mat .in{padding:9%;background:#f8f3e8}
+.frame img,.frame svg{width:100%;height:100%;object-fit:cover}
+.frame.mat img,.frame.mat svg{box-shadow:0 0 0 1px rgba(80,60,30,.35);object-fit:contain;background:#fff}
+.frame:nth-child(n+5){display:none}
+.manifest{background:var(--deep);color:#f6ead6}
+.manifest .it{color:#e8c77a}
+.manifest .rule{border-color:#b9785f}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px 6vw}
+.mgrid>div>p{font-size:19px}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 40px}
+.pillars h3{color:#fff;margin-bottom:6px}
+.pillars p{color:#ecdcc4;margin:0}
+.pillars .fleuron{color:#e8c77a;display:block;margin-bottom:6px}
+.medium:nth-of-type(even){background:var(--paper)}
+.mhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 6vw;align-items:end;margin-bottom:34px}
+.mhead p{font-size:18px;margin:0;max-width:38em}
+.grid{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:34px 30px}
+.card{margin:0;cursor:zoom-in;background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit}
+.card:focus-visible{outline:2px solid var(--rosso);outline-offset:6px}
+.card .frame{transition:transform .35s ease}
+.card:hover .frame{transform:translateY(-4px)}
+.cap{margin-top:14px}
+.cap h3{font-size:22px;font-style:italic;font-weight:600}
+.meta{color:var(--muted);font-size:16px}
+.tag{display:inline-block;margin-top:6px;font-size:14px;padding:2px 10px;border:1px solid var(--rule);border-radius:20px;white-space:nowrap}
+.tag.ok{border-color:var(--oro);color:var(--oro)}
+.tag.re{border-color:var(--rosso);color:var(--rosso)}
+.note{font-size:14px;color:var(--muted);margin-top:26px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;border-top:1px solid var(--rule);padding-top:30px;margin-top:30px}
+.how p{margin:6px 0 0;color:var(--muted)}
+.order{background:var(--walnut);color:#f3e7d3}
+.order .it{color:#e2bf72}
+.ogrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px 6vw;align-items:start}
+.ideas{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px}
+.ideas li{padding:10px 0;border-bottom:1px solid #5a4533}
+.ideas li::before{content:"❦ ";color:#e2bf72}
+.card2{background:#f8f1e2;color:#2a1b12;padding:clamp(22px,3vw,36px);box-shadow:0 0 0 1px #c9b48e,0 0 0 8px #f8f1e2,0 0 0 9px #c9b48e,0 20px 30px -16px #000}
+.card2 h3{font-size:30px;margin-bottom:4px}
+.card2 .it{color:#8a2a1d;font-size:20px}
+.card2 dl{margin:18px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 16px}
+.card2 dt{color:#6a5242}
+.card2 dd{margin:0;border-bottom:1px dotted #9d8566;min-height:1.6em;overflow-wrap:anywhere}
+.btn{display:inline-block;margin-top:22px;padding:12px 22px;min-height:44px;background:#8a2a1d;color:#fbf3e4;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover,.btn:focus-visible{background:#6b1f15;outline:2px solid #e2bf72;outline-offset:2px}
+footer{border-top:1px solid var(--rule);color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1000px);width:100%;color:#f3e7d3}
+dialog::backdrop{background:rgba(20,12,6,.88)}
+.lb{display:grid;gap:14px}
+.lb .frame .in{aspect-ratio:auto;max-height:72vh;display:grid;place-items:center}
+.lb .frame img,.lb .frame svg{max-height:68vh;width:auto;max-width:100%;height:auto}
+.lb .frame svg{width:100%;height:60vh}
+.lbbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.lbbar h3{font-style:italic;color:#fff}
+.lbbtn{min-width:44px;min-height:44px;background:transparent;color:#f3e7d3;border:1px solid #8c7457;font:inherit;font-size:20px;cursor:pointer}
+.lbbtn:hover,.lbbtn:focus-visible{border-color:#e2bf72;outline:0}
+@media(max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.head,.mgrid,.mhead,.ogrid{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}.wall .frame:nth-child(odd){transform:none}.pillars,.ideas{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.how{grid-template-columns:minmax(0,1fr)}.links{font-size:16px;gap:0 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .frame{transition:none}.card:hover .frame{transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#sakums" aria-label="Bottega Vita — uz sākumu"><b>BOTTEGA</b><i>Vita</i></a>
+  <div class="links"><a href="#par">Par mums</a><a href="#ella">Eļļa</a><a href="#pastelis">Pastelis</a><a href="#akvarelis">Akvarelis</a><a href="#pasutijumi">Pasūtījumi</a></div>
+</div></nav>
+
+<header class="band hero" id="sakums"><div class="wrap">
+  <div class="head">
+    <h1 class="mark" aria-label="Bottega Vita"><b>BOTTEGA</b><i>Vita</i></h1>
+    <div>
+      <span class="it">Gleznas no mūsu ģimenes darbnīcas</span>
+      <p>Itāliski <em>vita</em> nozīmē dzīve. Mūsu darbnīcā tā ir arī māksla: eļļas krāsa, pastelis, akvarelis un guaša, ko rada mamma Vita un viņas meitas Amelia un Emilia. Šajos Ziemassvētkos aicinām ieskatīties, izvēlēties un uzdāvināt gleznu, kas runā dvēseles valodā.</p>
+    </div>
+  </div>
+  <div class="wall" id="wall" aria-label="Izvēlētie darbi"></div>
+</div></header>
+
+<section class="band manifest" id="par"><div class="wrap mgrid">
+  <div>
+    <span class="it">Arte è vita</span>
+    <h2>Māksla ir dzīves valoda</h2>
+    <hr class="rule">
+    <p>Renesanses Itālijā <em>bottega</em> bija darbnīca, kur meistars strādāja kopā ar mācekļiem: viņi mācījās, kopēja lielos meistarus un pamazām atrada paši savu rokrakstu. Tāda ir arī mūsu darbnīca — trīs rokraksti vienā ģimenē: Vita, Amelia un Emilia.</p>
+    <p>Glezna vieno. Ap to sarunājas kolēģi, satuvinās ģimene, un svešs cilvēks pēkšņi kļūst saprotams.</p>
+  </div>
+  <div class="pillars">
+    <div><span class="fleuron">❦</span><h3>Ar rokām iepazīstam pasauli</h3><p>Otas spiediens, krīta samts, ūdens plūdums. Caur pieskārienu pasaule kļūst tuvāka, un skatiens kļūst plašāks un radošāks.</p></div>
+    <div><span class="fleuron">❦</span><h3>Sakārtojam un paužam jūtas</h3><p>Ko grūti pateikt vārdos, to var uzgleznot. Krāsa nomierina, atbrīvo un noliek emocijas savās vietās.</p></div>
+    <div><span class="fleuron">❦</span><h3>Atveram dvēseles pasauli</h3><p>Katrs darbs ir klusa vēstule no iekšienes: par to, ko redzam, par ko sapņojam un ko mīlam.</p></div>
+    <div><span class="fleuron">❦</span><h3>Rodam atbildes</h3><p>Pie molberta dzimst risinājumi: par sevi, par ģimeni, par darbu un par to, kā būt kopā ar citiem.</p></div>
+  </div>
+</div></section>
+
+<section class="band medium" id="ella"><div class="wrap">
+  <div class="mhead"><div><span class="it">Olio su tela</span><h2>Eļļas gleznas</h2></div>
+  <p>Eļļas krāsa ir lēna un dziļa, kā vecmeistaru darbnīcās. Slāni pa slānim tajā ieaug gaisma, siltums un laiks. Šīs gleznas ir radītas, lai paliktu: pie sienas, kur uz tām skatīsies gadiem un katru reizi ieraudzīs ko jaunu.</p></div>
+  <div class="grid" data-m="ella"></div>
+</div></section>
+
+<section class="band medium" id="pastelis"><div class="wrap">
+  <div class="mhead"><div><span class="it">Pastello</span><h2>Pasteļa darbi</h2></div>
+  <p>Pastelis ir tiešākais ceļš no rokas uz papīru. Krāsu ieberzē pirksti, tāpēc šajos darbos ir maigums, samts un elpa, kā atmiņā, kas vēl silta. Tie lieliski iederas kabinetā, guļamistabā vai dāvanā kādam, kam patīk klusums.</p></div>
+  <div class="grid" data-m="pastelis"></div>
+</div></section>
+
+<section class="band medium" id="akvarelis"><div class="wrap">
+  <div class="mhead"><div><span class="it">Acquerello e guazzo</span><h2>Akvareļi un guaša</h2></div>
+  <p>Akvarelī un guašā vadīt nozīmē arī ļaut. Ūdens izvēlas savu ceļu, un mēs tam sekojam. Tā rodas gaiši, viegli darbi ar mirkļa sajūtu: rīts, vējš, zieds, jūra.</p></div>
+  <div class="grid" data-m="akvarelis"></div>
+  <div class="how">
+    <div><h3>Oriģināli</h3><p>Mūsu pašu idejas un kompozīcijas, katra vienā eksemplārā.</p></div>
+    <div><h3>Reprodukcijas</h3><p>Ar roku gleznotas kopijas pēc klasisku darbu motīviem, kā to darīja bottegas mācekļi.</p></div>
+    <div><h3>Interpretācijas</h3><p>Ieskatāmies citu mākslinieku darbos un radām savu, unikālu variantu.</p></div>
+    <div><h3>Ģimenes kolekcija</h3><p>Daži darbi paliek mājās. Tos var apskatīt, un līdzīgu varam radīt Jums.</p></div>
+  </div>
+  <p class="note" id="samplenote">Kamēr darbu fotogrāfijas nav pievienotas, rāmjos redzamas zīmētas ainavas, un nosaukumi ir paraugi.</p>
+</div></section>
+
+<section class="band order" id="pasutijumi"><div class="wrap ogrid">
+  <div>
+    <span class="it">Su commissione</span>
+    <h2>Uzgleznosim tieši Jums</h2>
+    <hr class="rule">
+    <p>Ja kāds darbs jau atradis savas mājas, varam to uzgleznot vēlreiz. Vēl labāk: radīsim jaunu darbu pēc Jūsu idejas, fotogrāfijas vai sajūtas. Eļļā, pastelī vai akvarelī.</p>
+    <ul class="ideas">
+      <li>Ainava no mīļākā ceļojuma</li><li>Portrets vai ģimenes bilde</li>
+      <li>Mājdzīvnieka portrets</li><li>Ziedi un klusā daba</li>
+      <li>Glezna kabinetam vai birojam</li><li>Dāvanu karte gleznai</li>
+    </ul>
+  </div>
+  <div class="card2" id="kontakti">
+    <span class="it">Biglietto da visita</span>
+    <h3>Sazināsimies</h3>
+    <p>Zvani vai raksti īsziņu: pastāstīsim vairāk par darbiem, vienosimies par pasūtījumu, un darbus varēsi apskatīt arī klātienē.</p>
+    <dl id="contact"></dl>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <span>Bottega Vita · eļļa, pastelis, akvarelis</span>
+  <span>Ar mīlestību radīts ģimenes darbnīcā</span>
+</div></footer>
+
+<dialog id="lb" aria-label="Darba apskate">
+  <div class="lb">
+    <div class="frame" id="lbframe"><div class="in"></div></div>
+    <div class="lbbar">
+      <div><h3 id="lbt"></h3><div class="meta" id="lbm" style="color:#cdb898"></div></div>
+      <div><button class="lbbtn" id="lbp" aria-label="Iepriekšējais">‹</button> <button class="lbbtn" id="lbn" aria-label="Nākamais">›</button> <button class="lbbtn" id="lbx" aria-label="Aizvērt">×</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+/* === REDIĢĒ ŠEIT ============================================
+   KONTAKTI: aizpildi, un tie parādīsies vizītkartē. Tukšie paliek kā līnija.
+   AUTORI: meitu vārdi.
+   DARBI: file = ceļš līdz bildei mapē images/ (piem. "images/ella/toskana.jpg").
+     m: ella | pastelis | akvarelis
+     a: vita | amelia | emilia
+     t: originals | reprodukcija | interpretacija
+     s: pieejams | pasutams (pārdots, uzgleznosim vēlreiz) | kolekcija (nav pārdošanā)
+     tech: tehnika, ja atšķiras no sadaļas (piem. "Guaša")
+     r: bildes proporcija platums/augstums
+     h: 1–4 = vieta lielajā salona sienā augšā */
+const CONTACT = {"Tālrunis":"29225411"};
+const AUTHORS = {vita:"Vita",amelia:"Amelia",emilia:"Emilia"};
+const WORKS = [
+  {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400",h:1},
+  {file:"images/ella/venecija.jpg",title:"Venēcijas gondolas",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1097/1330",h:3},
+  {file:"images/ella/baka.jpg",title:"Bāka vētrā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1114/1316"},
+  {file:"images/ella/saulainie-ziedi.jpg",title:"Saulainie ziedi",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
+  {file:"images/ella/laiva.jpg",title:"Laiva krastā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1017/1400"},
+  {file:"images/ella/zens-un-jura.jpg",title:"Zēns un jūras grāmata",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1140/1400"},
+  {file:"images/ella/kaija.jpg",title:"Kaija",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1156/1400"},
+  {file:"images/ella/krabis.jpg",title:"Krabis pludmalē",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1400/1050"},
+  {file:"images/pastelis/ziloni.jpg",title:"Ziloņu ģimene",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1400/1050",h:2},
+  {file:"images/pastelis/polarlaci.jpg",title:"Polārlāču maigums",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"974/1260"},
+  {file:"images/pastelis/jaguars.jpg",title:"Jaguārs un pantera",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1400/1035"},
+  {file:"images/pastelis/papagailis.jpg",title:"Ara papagailis",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1176/838"},
+  {file:"images/akvarelis/ziemas-mezs.jpg",title:"Ziemas nakts mežā",m:"akvarelis",tech:"Guaša",a:"emilia",t:"originals",s:"pieejams",r:"1092/861",h:4},
+  {file:"images/akvarelis/vins.jpg",title:"Vīns divatā",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"968/1400"},
+  {file:"images/akvarelis/vistinas.jpg",title:"Vistiņu sarunas",m:"akvarelis",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
+  {file:"images/akvarelis/zelta-zivtina.jpg",title:"Zelta zivtiņa",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"738/978"},
+  {file:"images/akvarelis/pelite.jpg",title:"Pelīte uz sēnes",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1400/1257"},
+  {file:"images/akvarelis/varde.jpg",title:"Varde mušmires cepurē",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"633/921"}
+];
+/* ============================================================= */
+const T={originals:"Oriģināls",reprodukcija:"Reprodukcija",interpretacija:"Interpretācija"};
+const M={ella:"Eļļa",pastelis:"Pastelis",akvarelis:"Akvarelis"};
+const S={pieejams:["Pieejams","ok"],pasutams:["Pārdots · uzgleznosim vēlreiz","re"],kolekcija:["Ģimenes kolekcija",""]};
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PAL={
+  ella:{sky:["#e6a85c","#f7dfae"],sun:"#fff0c4",h:["#9b6a32","#6f7a3a","#45512a"],c:"#1f2b16",o:1},
+  pastelis:{sky:["#efc4cf","#fbe8d8"],sun:"#fff7ec",h:["#c7a6c8","#a9bb92","#8aa1b9"],c:"#5f7466",o:.92},
+  akvarelis:{sky:["#bcd8e3","#f7f3e8"],sun:"#fffdf6",h:["#9cc2c6","#86ad8f","#5f8aa0"],c:"#3f6a5a",o:.62}};
+function paint(seed,m){
+  let s=(seed*9301+49297)%2147483647||7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+  const p=PAL[m]||PAL.ella,id="g"+seed+m;
+  let hills="";
+  p.h.forEach((col,i)=>{const base=150+i*45;let d=`M0 ${base}`;for(let x=0;x<=400;x+=50)d+=` Q${x+25} ${base-20-rnd()*50} ${x+50} ${base-rnd()*20}`;hills+=`<path d="${d} L400 300 L0 300Z" fill="${col}" opacity="${p.o}"/>`;});
+  let trees="";const n=3+Math.floor(rnd()*4);
+  for(let i=0;i<n;i++){const x=40+rnd()*320,y=200+rnd()*50,h=50+rnd()*50;trees+=`<ellipse cx="${x}" cy="${y-h/2}" rx="${6+h/12}" ry="${h/2}" fill="${p.c}" opacity="${p.o}"/>`;}
+  const sx=60+rnd()*280;
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p.sky[0]}"/><stop offset="1" stop-color="${p.sky[1]}"/></linearGradient></defs><rect width="400" height="300" fill="url(#${id})"/><circle cx="${sx}" cy="80" r="26" fill="${p.sun}" opacity=".9"/>${hills}${trees}</svg>`;
+}
+const frameCls=m=>m==="ella"?"frame":"frame mat";
+function fill(box,w,i){
+  box.innerHTML="";
+  if(w.file){const img=new Image();img.src=w.file;img.alt=`${w.title} — ${M[w.m]||""}`;img.loading="lazy";img.onerror=()=>{box.innerHTML=paint(i+1,w.m)};box.appendChild(img);}
+  else box.innerHTML=paint(i+1,w.m);
+}
+/* salon wall */
+const wall=document.getElementById("wall");
+let hero=WORKS.map((w,i)=>[w,i]).filter(([w])=>w.h).sort((a,b)=>a[0].h-b[0].h);
+if(hero.length<4)hero=hero.concat(WORKS.map((w,i)=>[w,i]).filter(([w])=>!w.h)).slice(0,4);
+wall.innerHTML=hero.map(([w])=>`<div class="${frameCls(w.m)}" style="--r:${esc(w.r||"4/5")}"><div class="in"></div></div>`).join("");
+[...wall.children].forEach((f,k)=>fill(f.firstChild,hero[k][0],hero[k][1]));
+/* galleries */
+const order=[];
+document.querySelectorAll(".grid[data-m]").forEach(g=>{
+  const list=WORKS.map((w,i)=>[w,i]).filter(([w])=>w.m===g.dataset.m);
+  g.innerHTML=list.map(([w,i])=>{const st=S[w.s]||S.pieejams;order.push(i);
+    return `<button class="card" data-i="${i}"><div class="${frameCls(w.m)}" style="--r:${esc(w.r||"4/5")}"><div class="in"></div></div><div class="cap"><h3>${esc(w.title)}</h3><div class="meta">${esc(AUTHORS[w.a]||w.a)} · ${esc(w.tech?w.tech+" · ":"")}${esc(T[w.t]||"")}</div><span class="tag ${st[1]}">${st[0]}</span></div></button>`}).join("");
+  g.querySelectorAll(".card").forEach(c=>fill(c.querySelector(".in"),WORKS[+c.dataset.i],+c.dataset.i));
+});
+if(WORKS.some(w=>w.file))document.getElementById("samplenote").remove();
+/* contact card */
+document.getElementById("contact").innerHTML=Object.entries(CONTACT).filter(([k,v])=>v).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${k==="Tālrunis"?`<a href="tel:+371${esc(v)}">+371 ${esc(v)}</a>`:esc(v)}</dd>`).join("");
+/* lightbox */
+const lb=document.getElementById("lb"),lbIn=document.querySelector("#lbframe .in");let cur=0;
+function show(k){cur=(k+order.length)%order.length;const i=order[cur],w=WORKS[i],st=S[w.s]||S.pieejams;
+  document.getElementById("lbframe").className=frameCls(w.m);fill(lbIn,w,i);
+  document.getElementById("lbt").textContent=w.title;
+  document.getElementById("lbm").textContent=`${w.tech||M[w.m]} · ${AUTHORS[w.a]||w.a} · ${T[w.t]||""} · ${st[0]}`;}
+document.querySelectorAll(".card").forEach(c=>c.addEventListener("click",()=>{show(order.indexOf(+c.dataset.i));try{lb.showModal()}catch(e){lb.setAttribute("open","")}}));
+document.getElementById("lbp").onclick=()=>show(cur-1);
+document.getElementById("lbn").onclick=()=>show(cur+1);
+document.getElementById("lbx").onclick=()=>lb.close();
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+}
+</script>
+</body>
+</html>
