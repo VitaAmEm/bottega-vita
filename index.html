@@ -200,14 +200,14 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
   <div class="card2" id="kontakti">
     <span class="it">Biglietto da visita</span>
     <h3>Sazināsimies</h3>
-    <p>Zvani vai raksti īsziņu: pastāstīsim vairāk par darbiem, vienosimies par pasūtījumu, un darbus varēsi apskatīt arī klātienē.</p>
+    <p>Zvani, raksti īsziņu vai Instagram: pastāstīsim vairāk par darbiem, vienosimies par pasūtījumu, un darbus varēsi apskatīt arī klātienē.</p>
     <dl id="contact"></dl>
   </div>
 </div></section>
 
 <footer class="band"><div class="wrap">
   <span>La Bottega di Vita · eļļa, pastelis, akvarelis, guaša</span>
-  <span>Ar mīlestību radīts ģimenes darbnīcā</span>
+  <span><a href="https://www.instagram.com/labottegadivita/" target="_blank" rel="noopener">Instagram @labottegadivita</a> · Ar mīlestību radīts ģimenes darbnīcā</span>
 </div></footer>
 
 <dialog id="lb" aria-label="Darba apskate">
@@ -233,7 +233,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
      tech: tehnika, ja atšķiras no sadaļas (piem. "Guaša")
      r: bildes proporcija platums/augstums
      h: 1–4 = vieta lielajā salona sienā augšā */
-const CONTACT = {"Tālrunis":"29225411"};
+const CONTACT = {"Tālrunis":"29225411","Instagram":"labottegadivita"};
 const AUTHORS = {vita:"Vita",amelia:"Amelia",emilia:"Emilia"};
 const WORKS = [
   {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400",h:1},
@@ -305,7 +305,7 @@ document.querySelectorAll(".grid[data-m]").forEach(g=>{
 });
 if(WORKS.some(w=>w.file))document.getElementById("samplenote").remove();
 /* contact card */
-document.getElementById("contact").innerHTML=Object.entries(CONTACT).filter(([k,v])=>v).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${k==="Tālrunis"?`<a href="tel:+371${esc(v)}">+371 ${esc(v)}</a>`:esc(v)}</dd>`).join("");
+document.getElementById("contact").innerHTML=Object.entries(CONTACT).filter(([k,v])=>v).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${k==="Tālrunis"?`<a href="tel:+371${esc(v)}">+371 ${esc(v)}</a>`:k==="Instagram"?`<a href="https://www.instagram.com/${esc(v)}/" target="_blank" rel="noopener">@${esc(v)}</a>`:esc(v)}</dd>`).join("");
 /* lightbox */
 const lb=document.getElementById("lb"),lbIn=document.querySelector("#lbframe .in");let cur=0;
 function show(k){cur=(k+order.length)%order.length;const i=order[cur],w=WORKS[i],st=S[w.s]||S.pieejams;
