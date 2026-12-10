@@ -13,13 +13,13 @@
 <meta property="og:url" content="https://vitaamem.github.io/bottega-vita/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a warm, unhurried invitation from a family studio; hushed, elegant, generous with air
    IDEA an old Florentine bottega's exhibition catalogue: a salon wall of gilded frames, Roman lettering, ink rules
    PICTURE a salon hang of framed works across the first screen, each frame holding a photo or a painted Tuscan scene
    COLOUR ivory paper ground, sepia ink, Venetian red bands, burnished gold frames; night is a walnut gallery
-   TYPE Cinzel + Pinyon Script for the mark, Cormorant Garamond display, EB Garamond text
+   TYPE Cinzel + Pinyon Script for the mark, EB Garamond display and text
    LAYOUT laptop: name and intro across the top, the salon wall full width beneath; phone: name, wall in 2 columns, text */
 :root{color-scheme:light dark;--bg:light-dark(#f3eadb,#1b130d);--paper:light-dark(#fbf6ec,#241a12);--ink:light-dark(#2a1b12,#f1e6d3);--muted:light-dark(#6a5242,#bfae97);--rosso:light-dark(#8a2a1d,#e07a63);--oro:light-dark(#9a7228,#d8b466);--rule:light-dark(#cdb898,#4a3a2b);--deep:#5e1a12;--walnut:#2a1b12}
 :root[data-theme=light]{color-scheme:light}
@@ -29,13 +29,13 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:"EB Garamond",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
 h2{font-size:clamp(34px,4.6vw,52px)}
 h3{font-size:24px}
 p{margin:0 0 1em}
 .band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-.it{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--oro);font-size:22px}
+.it{font-family:"EB Garamond",serif;font-style:italic;color:var(--oro);font-size:22px}
 .rule{border:0;height:5px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:18px 0 26px;max-width:220px}
 .fleuron{color:var(--oro);font-size:26px;line-height:1}
 nav{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
@@ -95,6 +95,9 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .ideas{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px}
 .ideas li{padding:10px 0;border-bottom:1px solid #5a4533}
 .ideas li::before{content:"❦ ";color:#e2bf72}
+.gift{margin-top:30px;padding:22px 24px;border:1px solid #e2bf72;outline:1px solid #5a4533;outline-offset:5px}
+.gift h3{color:#e2bf72;font-size:28px;margin-bottom:6px}
+.gift p{margin:0}
 .card2{background:#f8f1e2;color:#2a1b12;padding:clamp(22px,3vw,36px);box-shadow:0 0 0 1px #c9b48e,0 0 0 8px #f8f1e2,0 0 0 9px #c9b48e,0 20px 30px -16px #000}
 .card2 h3{font-size:30px;margin-bottom:4px}
 .card2 .it{color:#8a2a1d;font-size:20px}
@@ -190,8 +193,9 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
     <ul class="ideas">
       <li>Ainava no mīļākā ceļojuma</li><li>Portrets vai ģimenes bilde</li>
       <li>Mājdzīvnieka portrets</li><li>Ziedi un klusā daba</li>
-      <li>Glezna kabinetam vai birojam</li><li>Dāvanu karte gleznai</li>
+      <li>Glezna kabinetam vai birojam</li><li>Jebkas, kas ienāk prātā: mēģināsim to iemūžināt</li>
     </ul>
+    <div class="gift"><h3>Dāvanu karte</h3><p>Nezināt, ko izvēlēties? Uzdāviniet dāvanu karti gleznai pēc pasūtījuma. Saņēmējs pats izvēlas tēmu, tehniku un izmēru, un mēs kopā radām darbu, kas būs tieši viņa.</p></div>
   </div>
   <div class="card2" id="kontakti">
     <span class="it">Biglietto da visita</span>
@@ -232,30 +236,30 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
 const CONTACT = {"Tālrunis":"29225411"};
 const AUTHORS = {vita:"Vita",amelia:"Amelia",emilia:"Emilia"};
 const WORKS = [
-  {file:"images/ella/engelis.jpg",title:"Eņģelis ar sirdi",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1148/1386",h:1},
-  {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400"},
+  {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400",h:1},
   {file:"images/ella/venecija.jpg",title:"Venēcijas gondolas",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1097/1330",h:3},
-  {file:"images/ella/venecijas-majas.jpg",title:"Mājas pie kanāla",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
   {file:"images/ella/sieviete-pie-juras.jpg",title:"Sieviete pie jūras",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1400/968"},
   {file:"images/ella/baka.jpg",title:"Bāka vētrā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1114/1316"},
   {file:"images/ella/saulainie-ziedi.jpg",title:"Saulainie ziedi",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
   {file:"images/ella/laiva.jpg",title:"Laiva krastā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1017/1400"},
   {file:"images/ella/zens-un-jura.jpg",title:"Zēns un jūras grāmata",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1140/1400"},
+  {file:"images/ella/venecijas-majas.jpg",title:"Mājas pie kanāla",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1050/1400"},
+  {file:"images/ella/engelis.jpg",title:"Eņģelis ar sirdi",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1148/1386"},
   {file:"images/ella/suns.jpg",title:"Uzticamais draugs",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1015/1120"},
   {file:"images/ella/kaija.jpg",title:"Kaija",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1156/1400"},
   {file:"images/ella/krabis.jpg",title:"Krabis pludmalē",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1400/1394"},
   {file:"images/pastelis/ziloni.jpg",title:"Ziloņu ģimene",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1400/986",h:2},
   {file:"images/pastelis/polarlaci.jpg",title:"Polārlāču maigums",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1152/1358"},
   {file:"images/pastelis/jaguars.jpg",title:"Jaguārs un pantera",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1400/1035"},
-  {file:"images/pastelis/pucens.jpg",title:"Pūcēns zālē",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1344/966"},
+  {file:"images/pastelis/venecija.jpg",title:"Gondolas krēslā",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1089/1400"},
   {file:"images/pastelis/buru-laiva.jpg",title:"Buras vakarā",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1218/1073"},
   {file:"images/pastelis/papagailis.jpg",title:"Ara papagailis",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1311/822"},
   {file:"images/akvarelis/ziemas-mezs.jpg",title:"Ziemas nakts mežā",m:"akvarelis",tech:"Guaša",a:"emilia",t:"originals",s:"pieejams",r:"1092/861",h:4},
   {file:"images/akvarelis/zirgs.jpg",title:"Pinkainais zirgs",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1027/1400"},
   {file:"images/akvarelis/svece.jpg",title:"Svecīte un liesmiņa",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"675/1154"},
   {file:"images/akvarelis/varde.jpg",title:"Varde mušmires cepurē",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"916/1360"},
-  {file:"images/akvarelis/vins.jpg",title:"Vīns divatā",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"968/1400"},
-  {file:"images/akvarelis/vistinas.jpg",title:"Vistiņu sarunas",m:"akvarelis",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
+  {file:"images/akvarelis/vins.jpg",title:"Vīns divatā",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1073/1400"},
+  {file:"images/akvarelis/vistinas.jpg",title:"Vistiņas atvaļinājumā",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1120/1023"},
   {file:"images/akvarelis/zelta-zivtina.jpg",title:"Zelta zivtiņa",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"738/978"},
   {file:"images/akvarelis/pelite.jpg",title:"Pelīte uz sēnes",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1400/1257"}
 ];
