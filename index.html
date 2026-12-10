@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bottega Vita gleznas</title>
+<title>La Bottega di Vita</title>
 <meta name="claude:search" content="Ziemassvētku tirdziņa lapa ģimenes gleznu darbnīcai itāļu vintage stilā. Apmeklētājs apskata eļļas, pasteļa un akvareļa darbus zeltītos rāmjos, atver tos palielinātus un uzzina par darbiem uz pasūtījumu. Līdzīga vecam itāļu galerijas katalogam vai salona izstādei.">
-<meta name="description" content="Bottega Vita — ģimenes gleznu darbnīca. Eļļa, pastelis un akvarelis: oriģināli, reprodukcijas un darbi uz pasūtījumu.">
+<meta name="description" content="La Bottega di Vita — ģimenes gleznu darbnīca. Eļļa, pastelis un akvarelis: oriģināli, reprodukcijas un darbi uz pasūtījumu.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Bottega Vita — gleznas no mūsu ģimenes darbnīcas">
+<meta property="og:title" content="La Bottega di Vita — gleznas no mūsu ģimenes darbnīcas">
 <meta property="og:description" content="Eļļa, pastelis, akvarelis un guaša. Oriģināli, reprodukcijas un darbi uz pasūtījumu.">
 <meta property="og:image" content="https://vitaamem.github.io/bottega-vita/kolaza-mazs.jpg">
 <meta property="og:url" content="https://vitaamem.github.io/bottega-vita/">
@@ -50,17 +50,17 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .hero{padding-bottom:clamp(24px,3vw,44px)}
 .head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px 6vw;align-items:end;margin-bottom:clamp(26px,3.5vw,48px)}
 .mark{display:flex;flex-direction:column}
-.mark b{font:600 clamp(26px,4vw,46px)/1 "Cinzel",serif;letter-spacing:.2em}
+.mark b{font:600 clamp(20px,3.4vw,40px)/1 "Cinzel",serif;letter-spacing:.16em}
 .mark i{font:clamp(84px,13vw,170px)/.8 "Pinyon Script",cursive;color:var(--rosso);font-style:normal;margin:4px 0 0 clamp(30px,6vw,90px)}
 .head p{font-size:19px;max-width:34em}
 .head .it{display:block;margin-bottom:8px}
 .wall{display:grid;grid-template-columns:1fr 1.5fr .95fr 1.25fr;gap:clamp(14px,2.4vw,34px);align-items:center}
 .wall .frame:nth-child(odd){transform:translateY(-10px)}
 .frame{position:relative;padding:clamp(7px,1vw,14px);background:linear-gradient(135deg,#6f4f17,#e2c26f 28%,#9a7226 52%,#f1d98e 74%,#6f4f17);box-shadow:inset 0 0 0 1px #4d350e,inset 0 0 0 4px rgba(255,240,190,.35),0 14px 22px -12px rgba(30,15,5,.7)}
-.frame .in{position:relative;overflow:hidden;background:#efe6d3;box-shadow:inset 0 0 0 2px rgba(60,40,10,.45);aspect-ratio:var(--r,4/5)}
-.frame.mat .in{padding:9%;background:#f8f3e8}
-.frame img,.frame svg{width:100%;height:100%;object-fit:cover}
-.frame.mat img,.frame.mat svg{box-shadow:0 0 0 1px rgba(80,60,30,.35);object-fit:contain;background:#fff}
+.frame .in{position:relative;overflow:hidden;background:#efe6d3;box-shadow:inset 0 0 0 2px rgba(60,40,10,.45)}
+.frame.mat .in{padding:8%;background:#f8f3e8}
+.frame img,.frame svg{width:100%;height:auto;aspect-ratio:var(--r,4/5);object-fit:cover}
+.frame.mat img,.frame.mat svg{box-shadow:0 0 0 1px rgba(80,60,30,.45),1px 2px 4px rgba(60,40,10,.25)}
 .frame:nth-child(n+5){display:none}
 .manifest{background:var(--deep);color:#f6ead6}
 .manifest .it{color:#e8c77a}
@@ -74,7 +74,8 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .medium:nth-of-type(even){background:var(--paper)}
 .mhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 6vw;align-items:end;margin-bottom:34px}
 .mhead p{font-size:18px;margin:0;max-width:38em}
-.grid{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:34px 30px}
+.grid{align-items:start;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 30px}
+.grid.c3{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 44px}
 .card{margin:0;cursor:zoom-in;background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit}
 .card:focus-visible{outline:2px solid var(--rosso);outline-offset:6px}
 .card .frame{transition:transform .35s ease}
@@ -107,14 +108,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1000px);width:100%;color:#f3e7d3}
 dialog::backdrop{background:rgba(20,12,6,.88)}
 .lb{display:grid;gap:14px}
-.lb .frame .in{aspect-ratio:auto;max-height:72vh;display:grid;place-items:center}
+.lb .frame .in{max-height:72vh;display:grid;place-items:center}
+.lb .frame img{aspect-ratio:auto}
 .lb .frame img,.lb .frame svg{max-height:68vh;width:auto;max-width:100%;height:auto}
 .lb .frame svg{width:100%;height:60vh}
 .lbbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .lbbar h3{font-style:italic;color:#fff}
 .lbbtn{min-width:44px;min-height:44px;background:transparent;color:#f3e7d3;border:1px solid #8c7457;font:inherit;font-size:20px;cursor:pointer}
 .lbbtn:hover,.lbbtn:focus-visible{border-color:#e2bf72;outline:0}
-@media(max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.how,.grid,.grid.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid,.grid.c3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.head,.mgrid,.mhead,.ogrid{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}.wall .frame:nth-child(odd){transform:none}.pillars,.ideas{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:460px){.how{grid-template-columns:minmax(0,1fr)}.links{font-size:16px;gap:0 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .frame{transition:none}.card:hover .frame{transform:none}}
@@ -122,13 +125,13 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="#sakums" aria-label="Bottega Vita — uz sākumu"><b>BOTTEGA</b><i>Vita</i></a>
+  <a class="logo" href="#sakums" aria-label="La Bottega di Vita — uz sākumu"><b>LA BOTTEGA DI</b><i>Vita</i></a>
   <div class="links"><a href="#par">Par mums</a><a href="#ella">Eļļa</a><a href="#pastelis">Pastelis</a><a href="#akvarelis">Akvarelis</a><a href="#pasutijumi">Pasūtījumi</a></div>
 </div></nav>
 
 <header class="band hero" id="sakums"><div class="wrap">
   <div class="head">
-    <h1 class="mark" aria-label="Bottega Vita"><b>BOTTEGA</b><i>Vita</i></h1>
+    <h1 class="mark" aria-label="La Bottega di Vita"><b>LA BOTTEGA DI</b><i>Vita</i></h1>
     <div>
       <span class="it">Gleznas no mūsu ģimenes darbnīcas</span>
       <p>Itāliski <em>vita</em> nozīmē dzīve. Mūsu darbnīcā tā ir arī māksla: eļļas krāsa, pastelis, akvarelis un guaša, ko rada mamma Vita un viņas meitas Amelia un Emilia. Šajos Ziemassvētkos aicinām ieskatīties, izvēlēties un uzdāvināt gleznu, kas runā dvēseles valodā.</p>
@@ -142,7 +145,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
     <span class="it">Arte è vita</span>
     <h2>Māksla ir dzīves valoda</h2>
     <hr class="rule">
-    <p>Renesanses Itālijā <em>bottega</em> bija darbnīca, kur meistars strādāja kopā ar mācekļiem: viņi mācījās, kopēja lielos meistarus un pamazām atrada paši savu rokrakstu. Tāda ir arī mūsu darbnīca — trīs rokraksti vienā ģimenē: Vita, Amelia un Emilia.</p>
+    <p>Renesanses Itālijā <em>bottega</em> bija darbnīca, kur meistars strādāja kopā ar mācekļiem: viņi mācījās, kopēja lielos meistarus un pamazām atrada paši savu rokrakstu. Tāda ir arī mūsu darbnīca — trīs rokraksti vienā ģimenē: Vita, Amelia un Emilia. <em>La Bottega di Vita</em> nozīmē gan „Vitas darbnīca”, gan „dzīves darbnīca”.</p>
     <p>Glezna vieno. Ap to sarunājas kolēģi, satuvinās ģimene, un svešs cilvēks pēkšņi kļūst saprotams.</p>
   </div>
   <div class="pillars">
@@ -199,7 +202,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span>Bottega Vita · eļļa, pastelis, akvarelis</span>
+  <span>La Bottega di Vita · eļļa, pastelis, akvarelis, guaša</span>
   <span>Ar mīlestību radīts ģimenes darbnīcā</span>
 </div></footer>
 
@@ -229,24 +232,32 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
 const CONTACT = {"Tālrunis":"29225411"};
 const AUTHORS = {vita:"Vita",amelia:"Amelia",emilia:"Emilia"};
 const WORKS = [
-  {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400",h:1},
+  {file:"images/ella/engelis.jpg",title:"Eņģelis ar sirdi",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1148/1386",h:1},
+  {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400"},
   {file:"images/ella/venecija.jpg",title:"Venēcijas gondolas",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1097/1330",h:3},
+  {file:"images/ella/venecijas-majas.jpg",title:"Mājas pie kanāla",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
+  {file:"images/ella/sieviete-pie-juras.jpg",title:"Sieviete pie jūras",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1400/968"},
   {file:"images/ella/baka.jpg",title:"Bāka vētrā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1114/1316"},
   {file:"images/ella/saulainie-ziedi.jpg",title:"Saulainie ziedi",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
   {file:"images/ella/laiva.jpg",title:"Laiva krastā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1017/1400"},
   {file:"images/ella/zens-un-jura.jpg",title:"Zēns un jūras grāmata",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1140/1400"},
+  {file:"images/ella/suns.jpg",title:"Uzticamais draugs",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1015/1120"},
   {file:"images/ella/kaija.jpg",title:"Kaija",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1156/1400"},
-  {file:"images/ella/krabis.jpg",title:"Krabis pludmalē",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1400/1050"},
-  {file:"images/pastelis/ziloni.jpg",title:"Ziloņu ģimene",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1400/1050",h:2},
-  {file:"images/pastelis/polarlaci.jpg",title:"Polārlāču maigums",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"974/1260"},
+  {file:"images/ella/krabis.jpg",title:"Krabis pludmalē",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1400/1394"},
+  {file:"images/pastelis/ziloni.jpg",title:"Ziloņu ģimene",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1400/986",h:2},
+  {file:"images/pastelis/polarlaci.jpg",title:"Polārlāču maigums",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1152/1358"},
   {file:"images/pastelis/jaguars.jpg",title:"Jaguārs un pantera",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1400/1035"},
-  {file:"images/pastelis/papagailis.jpg",title:"Ara papagailis",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1176/838"},
+  {file:"images/pastelis/pucens.jpg",title:"Pūcēns zālē",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1344/966"},
+  {file:"images/pastelis/buru-laiva.jpg",title:"Buras vakarā",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1218/1073"},
+  {file:"images/pastelis/papagailis.jpg",title:"Ara papagailis",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1311/822"},
   {file:"images/akvarelis/ziemas-mezs.jpg",title:"Ziemas nakts mežā",m:"akvarelis",tech:"Guaša",a:"emilia",t:"originals",s:"pieejams",r:"1092/861",h:4},
+  {file:"images/akvarelis/zirgs.jpg",title:"Pinkainais zirgs",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1027/1400"},
+  {file:"images/akvarelis/svece.jpg",title:"Svecīte un liesmiņa",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"675/1154"},
+  {file:"images/akvarelis/varde.jpg",title:"Varde mušmires cepurē",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"916/1360"},
   {file:"images/akvarelis/vins.jpg",title:"Vīns divatā",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"968/1400"},
   {file:"images/akvarelis/vistinas.jpg",title:"Vistiņu sarunas",m:"akvarelis",a:"vita",t:"originals",s:"pieejams",r:"1050/1400"},
   {file:"images/akvarelis/zelta-zivtina.jpg",title:"Zelta zivtiņa",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"738/978"},
-  {file:"images/akvarelis/pelite.jpg",title:"Pelīte uz sēnes",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1400/1257"},
-  {file:"images/akvarelis/varde.jpg",title:"Varde mušmires cepurē",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"633/921"}
+  {file:"images/akvarelis/pelite.jpg",title:"Pelīte uz sēnes",m:"akvarelis",a:"emilia",t:"originals",s:"pieejams",r:"1400/1257"}
 ];
 /* ============================================================= */
 const T={originals:"Oriģināls",reprodukcija:"Reprodukcija",interpretacija:"Interpretācija"};
@@ -283,6 +294,7 @@ wall.innerHTML=hero.map(([w])=>`<div class="${frameCls(w.m)}" style="--r:${esc(w
 const order=[];
 document.querySelectorAll(".grid[data-m]").forEach(g=>{
   const list=WORKS.map((w,i)=>[w,i]).filter(([w])=>w.m===g.dataset.m);
+  if(list.length%4&&!(list.length%3))g.classList.add("c3");
   g.innerHTML=list.map(([w,i])=>{const st=S[w.s]||S.pieejams;order.push(i);
     return `<button class="card" data-i="${i}"><div class="${frameCls(w.m)}" style="--r:${esc(w.r||"4/5")}"><div class="in"></div></div><div class="cap"><h3>${esc(w.title)}</h3><div class="meta">${esc(AUTHORS[w.a]||w.a)} · ${esc(w.tech?w.tech+" · ":"")}${esc(T[w.t]||"")}</div><span class="tag ${st[1]}">${st[0]}</span></div></button>`}).join("");
   g.querySelectorAll(".card").forEach(c=>fill(c.querySelector(".in"),WORKS[+c.dataset.i],+c.dataset.i));
