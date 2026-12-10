@@ -95,6 +95,7 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .ideas{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px}
 .ideas li{padding:10px 0;border-bottom:1px solid #5a4533}
 .ideas li::before{content:"❦ ";color:#e2bf72}
+.more{margin:22px 0 0;padding-left:16px;border-left:2px solid #e2bf72;font-style:italic;color:#f3e7d3}
 .gift{margin-top:30px;padding:22px 24px;border:1px solid #e2bf72;outline:1px solid #5a4533;outline-offset:5px}
 .gift h3{color:#e2bf72;font-size:28px;margin-bottom:6px}
 .gift p{margin:0}
@@ -190,9 +191,10 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
     <h2>Uzgleznosim tieši Jums</h2>
     <hr class="rule">
     <p>Ja kāds darbs jau atradis savas mājas, varam to uzgleznot vēlreiz. Vēl labāk: radīsim jaunu darbu pēc Jūsu idejas, fotogrāfijas vai sajūtas. Eļļā, pastelī vai akvarelī.</p>
+    <p class="more">Šeit redzama tikai neliela daļa mūsu darbu, lai parādītu, kādas tēmas gleznojam. Mums ir vēl daudz dažādu darbu: pastāstiet, kas Jūs interesē, un parādīsim, kas pieejams.</p>
     <ul class="ideas">
-      <li>Ainava no mīļākā ceļojuma</li><li>Portrets vai ģimenes bilde</li>
-      <li>Mājdzīvnieka portrets</li><li>Ziedi un klusā daba</li>
+      <li>Ainava no mīļākā ceļojuma</li><li>Jūra, ūdens un gaisma</li>
+      <li>Dzīvnieki un putni</li><li>Ziedi un klusā daba</li>
       <li>Glezna kabinetam vai birojam</li><li>Jebkas, kas ienāk prātā: mēģināsim to iemūžināt</li>
     </ul>
     <div class="gift"><h3>Dāvanu karte</h3><p>Nezināt, ko izvēlēties? Uzdāviniet dāvanu karti gleznai pēc pasūtījuma. Saņēmējs pats izvēlas tēmu, tehniku un izmēru, un mēs kopā radām darbu, kas būs tieši viņa.</p></div>
@@ -239,7 +241,7 @@ const WORKS = [
   {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400",h:1},
   {file:"images/ella/venecija.jpg",title:"Venēcijas gondolas",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1097/1330",h:3},
   {file:"images/ella/sieviete-pie-juras.jpg",title:"Sieviete pie jūras",m:"ella",a:"amelia",t:"originals",s:"pieejams",r:"1400/968"},
-  {file:"images/ella/baka.jpg",title:"Bāka vētrā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1114/1316"},
+  {file:"images/ella/baka.jpg",title:"Bāka vētrā",m:"ella",a:"amelia",t:"originals",s:"pasutams",r:"1114/1316"},
   {file:"images/ella/saulainie-ziedi.jpg",title:"Saulainie ziedi",m:"ella",a:"vita",t:"originals",s:"pasutams",r:"1050/1400"},
   {file:"images/ella/laiva.jpg",title:"Laiva krastā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1017/1400"},
   {file:"images/ella/zens-un-jura.jpg",title:"Zēns un jūras grāmata",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1140/1400"},
@@ -252,8 +254,8 @@ const WORKS = [
   {file:"images/pastelis/polarlaci.jpg",title:"Polārlāču maigums",m:"pastelis",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1152/1358"},
   {file:"images/pastelis/jaguars.jpg",title:"Jaguārs un pantera",m:"pastelis",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1400/1035"},
   {file:"images/pastelis/venecija.jpg",title:"Gondolas krēslā",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1089/1400"},
-  {file:"images/pastelis/buru-laiva.jpg",title:"Buras vakarā",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1218/1073"},
-  {file:"images/pastelis/papagailis.jpg",title:"Ara papagailis",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1311/822"},
+  {file:"images/pastelis/buru-laiva.jpg",title:"Buras vakarā",m:"pastelis",a:"vita",t:"originals",s:"pasutams",r:"1218/1073"},
+  {file:"images/pastelis/papagailis.jpg",title:"Ara papagailis",m:"pastelis",a:"vita",t:"originals",s:"kolekcija",r:"1311/822"},
   {file:"images/akvarelis/ziemas-mezs.jpg",title:"Ziemas nakts mežā",m:"akvarelis",tech:"Guaša",a:"emilia",t:"originals",s:"pieejams",r:"1092/861",h:4},
   {file:"images/akvarelis/zirgs.jpg",title:"Pinkainais zirgs",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1027/1400"},
   {file:"images/akvarelis/svece.jpg",title:"Svecīte un liesmiņa",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"675/1154"},
