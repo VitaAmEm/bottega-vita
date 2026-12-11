@@ -174,13 +174,13 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
 
 <section class="band medium" id="akvarelis"><div class="wrap">
   <div class="mhead"><div><span class="it">Acquerello e guazzo</span><h2>Akvareļi un guaša</h2></div>
-  <p>Akvarelī un guašā vadīt nozīmē arī ļaut. Ūdens izvēlas savu ceļu, un mēs tam sekojam. Akvareļi ir Emilias mācību darbi pēc citu mākslinieku motīviem, kā to darīja bottegas mācekļi. Tos var apskatīt, un savu, unikālu darbu varam radīt Jums pēc pasūtījuma.</p></div>
+  <p>Akvarelī un guašā vadīt nozīmē arī ļaut. Ūdens izvēlas savu ceļu, un mēs tam sekojam. Akvareļi lielākoties ir Emilias mācību darbi pēc citu mākslinieku motīviem, kā to darīja bottegas mācekļi. Tos var apskatīt, un savu, unikālu darbu varam radīt Jums pēc pasūtījuma.</p></div>
   <div class="grid" data-m="akvarelis"></div>
   <div class="how">
     <div><h3>Oriģināli</h3><p>Mūsu pašu idejas un kompozīcijas, katra vienā eksemplārā.</p></div>
     <div><h3>Reprodukcijas</h3><p>Ar roku gleznotas kopijas pēc klasisku darbu motīviem, kā to darīja bottegas mācekļi.</p></div>
     <div><h3>Interpretācijas</h3><p>Ieskatāmies citu mākslinieku darbos un radām savu, unikālu variantu.</p></div>
-    <div><h3>Ģimenes kolekcija</h3><p>Daži darbi paliek mājās. Tos var apskatīt, un līdzīgu varam radīt Jums.</p></div>
+    <div><h3>Ģimenes kolekcija</h3><p>Daži darbi paliek mājās, citi ar pateicību dāvināti mūsu sargeņģeļiem: tuviem cilvēkiem, kas mūs atbalsta. Līdzīgu varam radīt Jums.</p></div>
   </div>
   <p class="note" id="samplenote">Kamēr darbu fotogrāfijas nav pievienotas, rāmjos redzamas zīmētas ainavas, un nosaukumi ir paraugi.</p>
 </div></section>
@@ -231,7 +231,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
      m: ella | pastelis | akvarelis
      a: vita | amelia | emilia
      t: originals | reprodukcija | interpretacija
-     s: pieejams | pasutams (pārdots, uzgleznosim vēlreiz) | kolekcija (nav pārdošanā)
+     s: pieejams | pasutams (pārdots, uzgleznosim vēlreiz) | kolekcija (nav pārdošanā) | pardots | davinats | davinats_re (dāvināts, uzgleznosim līdzīgu)
      tech: tehnika, ja atšķiras no sadaļas (piem. "Guaša")
      r: bildes proporcija platums/augstums
      h: 1–4 = vieta lielajā salona sienā augšā */
@@ -241,8 +241,8 @@ const WORKS = [
   {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400",h:1},
   {file:"images/ella/venecija.jpg",title:"Venēcijas gondolas",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1097/1330",h:3},
   {file:"images/ella/sieviete-pie-juras.jpg",title:"Sieviete pie jūras",m:"ella",a:"amelia",t:"reprodukcija",s:"kolekcija",r:"1400/968"},
-  {file:"images/ella/baka.jpg",title:"Bāka vētrā",m:"ella",a:"amelia",t:"reprodukcija",s:"pardots",r:"1114/1316"},
-  {file:"images/ella/saulainie-ziedi.jpg",title:"Saulainie ziedi",m:"ella",a:"vita",t:"originals",s:"pasutams",r:"1050/1400"},
+  {file:"images/ella/baka.jpg",title:"Bāka vētrā",m:"ella",a:"amelia",t:"reprodukcija",s:"davinats",r:"1114/1316"},
+  {file:"images/ella/saulainie-ziedi.jpg",title:"Saulainie ziedi",m:"ella",a:"vita",t:"originals",s:"davinats_re",r:"1050/1400"},
   {file:"images/ella/laiva.jpg",title:"Laiva krastā",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1017/1400"},
   {file:"images/ella/zens-un-jura.jpg",title:"Zēns un jūras grāmata",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1140/1400"},
   {file:"images/ella/venecijas-majas.jpg",title:"Mājas pie kanāla",m:"ella",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1050/1400"},
@@ -254,7 +254,7 @@ const WORKS = [
   {file:"images/pastelis/polarlaci.jpg",title:"Polārlāču maigums",m:"pastelis",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1152/1358"},
   {file:"images/pastelis/jaguars.jpg",title:"Jaguārs un pantera",m:"pastelis",a:"vita",t:"reprodukcija",s:"kolekcija",r:"1400/1035"},
   {file:"images/pastelis/venecija.jpg",title:"Gondolas krēslā",m:"pastelis",a:"vita",t:"originals",s:"pieejams",r:"1089/1400"},
-  {file:"images/pastelis/buru-laiva.jpg",title:"Buras vakarā",m:"pastelis",a:"vita",t:"originals",s:"pasutams",r:"1218/1073"},
+  {file:"images/pastelis/buru-laiva.jpg",title:"Buras vakarā",m:"pastelis",a:"vita",t:"originals",s:"davinats_re",r:"1218/1073"},
   {file:"images/pastelis/papagailis.jpg",title:"Ara papagailis",m:"pastelis",a:"vita",t:"originals",s:"kolekcija",r:"1311/822"},
   {file:"images/akvarelis/ziemas-mezs.jpg",title:"Ziemas nakts mežā",m:"akvarelis",tech:"Guaša",a:"emilia",t:"originals",s:"pieejams",r:"1092/861",h:4},
   {file:"images/akvarelis/zirgs.jpg",title:"Pinkainais zirgs",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1027/1400"},
@@ -262,13 +262,13 @@ const WORKS = [
   {file:"images/akvarelis/varde.jpg",title:"Varde mušmires cepurē",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"916/1360"},
   {file:"images/akvarelis/vins.jpg",title:"Vīns divatā",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1073/1400"},
   {file:"images/akvarelis/vistinas.jpg",title:"Vistiņas atvaļinājumā",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1120/1023"},
-  {file:"images/akvarelis/zelta-zivtina.jpg",title:"Zelta zivtiņa",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"738/978"},
+  {file:"images/akvarelis/zelta-zivtina.jpg",title:"Zelta zivtiņa",m:"akvarelis",a:"emilia",t:"interpretacija",s:"pasutams",r:"738/978"},
   {file:"images/akvarelis/pelite.jpg",title:"Pelīte uz sēnes",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1400/1257"}
 ];
 /* ============================================================= */
 const T={originals:"Oriģināls",reprodukcija:"Reprodukcija",interpretacija:"Interpretācija"};
 const M={ella:"Eļļa",pastelis:"Pastelis",akvarelis:"Akvarelis"};
-const S={pieejams:["Pieejams","ok"],pasutams:["Pārdots · uzgleznosim vēlreiz","re"],pardots:["Pārdots",""],kolekcija:["Ģimenes kolekcija",""]};
+const S={pieejams:["Pieejams","ok"],pasutams:["Pārdots · uzgleznosim vēlreiz","re"],pardots:["Pārdots",""],davinats:["Dāvināts ar pateicību",""],davinats_re:["Dāvināts ar pateicību · uzgleznosim līdzīgu","re"],kolekcija:["Ģimenes kolekcija",""]};
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const PAL={
   ella:{sky:["#e6a85c","#f7dfae"],sun:"#fff0c4",h:["#9b6a32","#6f7a3a","#45512a"],c:"#1f2b16",o:1},
