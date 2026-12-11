@@ -199,7 +199,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
 <section class="band master" id="meistars"><div class="wrap">
   <div class="mhead"><div><span class="it">Il maestro della bottega</span><h2>Meistara darbi</h2></div>
   <div><p>Katrā īstā <em>bottegā</em> ir meistars. Mūsējais ir gleznotājs <strong>Artūrs Agadžanjans</strong>, pie kura mācāmies redzēt gaismu, krāsu un otas vēzienu. Artūrs ir gleznotājs un mākslas pedagogs, un viņš nāk no ievērojamas mākslinieku ģimenes. Viņa vectēvs <strong>Levons Agadžanjans</strong> (1940–1999) bija viens no ražīgākajiem Rīgas porcelāna fabrikas formu māksliniekiem, un Rīgas Porcelāna muzejs viņam veltījis arī grāmatu. Ģimenes porcelāna tradīciju turpina arī Gajana Agadžanjana, kas apglezno porcelānu un ir radījusi dekorus Levona veidotajām formām. Viņa ainavās jūra elpo, pļavas zied un ziema mirdz: drosmīgi, sulīgi triepieni un dzīva gaisma.</p>
-  <p class="mnote">Visi šeit redzamie darbi ir meistara oriģināli, un visi ir pieejami. Par tiem sazinieties ar Artūru tieši vai ar mūsu starpniecību, zvanot <a href="tel:+37129225411">29225411</a>. <a href="https://www.facebook.com/arturs.agadzanjans" target="_blank" rel="noopener">Artūra Facebook profilā</a> var redzēt arī citus viņa darbus.</p></div></div>
+  <p class="mnote">Visi šeit redzamie darbi ir meistara oriģināli, un visi ir pieejami. Par tiem sazinieties ar Artūru tieši vai ar mūsu starpniecību, zvanot <a href="tel:+37129225411">29225411</a>. <a href="https://www.instagram.com/artursagadzanjans/" target="_blank" rel="noopener">Artūra Instagram profilā</a> var redzēt arī citus viņa darbus.</p></div></div>
   <div class="grid" data-m="ella" data-g="meistars"></div>
 </div></section>
 
@@ -332,7 +332,7 @@ document.querySelectorAll(".grid[data-m]").forEach(g=>{
   if(list.length%4&&!(list.length%3))g.classList.add("c3");
   g.innerHTML=list.map(([w,i])=>{const st=S[w.s]||S.pieejams;order.push(i);
     return `<button class="card" data-i="${i}"><div class="${frameCls(w.m)}" style="--r:${esc(w.r||"4/5")}"><div class="in"></div></div><div class="cap"><h3>${esc(w.title)}</h3><div class="meta">${esc(AUTHORS[w.a]||w.a)} · ${esc(w.tech?w.tech+" · ":"")}${esc(T[w.t]||"")}</div><span class="tag ${st[1]}">${st[0]}</span></div></button>`}).join("");
-  if(g.dataset.g==="meistars")g.insertAdjacentHTML("beforeend",`<a class="fbcard" href="https://www.facebook.com/arturs.agadzanjans" target="_blank" rel="noopener"><span class="fleuron">❦</span><b>Vairāk meistara darbu</b><span>Artūrs Agadžanjans Facebook →</span></a>`);
+  if(g.dataset.g==="meistars")g.insertAdjacentHTML("beforeend",`<a class="fbcard" href="https://www.instagram.com/artursagadzanjans/" target="_blank" rel="noopener"><span class="fleuron">❦</span><b>Vairāk meistara darbu</b><span>@artursagadzanjans Instagram →</span></a>`);
   g.querySelectorAll(".card").forEach(c=>fill(c.querySelector(".in"),WORKS[+c.dataset.i],+c.dataset.i));
 });
 if(WORKS.some(w=>w.file))document.getElementById("samplenote").remove();
