@@ -87,6 +87,17 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .tag.ok{border-color:var(--oro);color:var(--oro)}
 .tag.re{border-color:var(--rosso);color:var(--rosso)}
 .note{font-size:14px;color:var(--muted);margin-top:26px}
+.master{background:var(--deep);color:#f6ead6}
+.master .it{color:#e8c77a}
+.master h2,.master .cap h3,.master strong{color:#fff}
+.master .meta{color:#d9c6a8}
+.master .tag.ok{border-color:#e8c77a;color:#e8c77a}
+.master a{color:#e8c77a}
+.mnote{margin-top:14px!important;padding-left:16px;border-left:2px solid #e8c77a;font-style:italic}
+.fbcard{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;text-align:center;aspect-ratio:3/4;padding:24px;border:1px solid #e8c77a;outline:1px solid #6a4a3a;outline-offset:6px;text-decoration:none;color:#f6ead6!important}
+.fbcard b{font-size:24px;font-style:italic;font-weight:600;color:#fff}
+.fbcard .fleuron{color:#e8c77a;font-size:28px}
+.fbcard:hover,.fbcard:focus-visible{background:rgba(232,199,122,.08)}
 .how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;border-top:1px solid var(--rule);padding-top:30px;margin-top:30px}
 .how p{margin:6px 0 0;color:var(--muted)}
 .order{background:var(--walnut);color:#f3e7d3}
@@ -130,7 +141,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#sakums" aria-label="La Bottega di Vita — uz sākumu"><b>LA BOTTEGA DI</b><i>Vita</i></a>
-  <div class="links"><a href="#par">Par mums</a><a href="#ella">Eļļa</a><a href="#pastelis">Pastelis</a><a href="#akvarelis">Akvarelis</a><a href="#pasutijumi">Pasūtījumi</a></div>
+  <div class="links"><a href="#par">Par mums</a><a href="#ella">Eļļa</a><a href="#pastelis">Pastelis</a><a href="#akvarelis">Akvarelis</a><a href="#meistars">Meistars</a><a href="#pasutijumi">Pasūtījumi</a></div>
 </div></nav>
 
 <header class="band hero" id="sakums"><div class="wrap">
@@ -185,6 +196,13 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
   <p class="note" id="samplenote">Kamēr darbu fotogrāfijas nav pievienotas, rāmjos redzamas zīmētas ainavas, un nosaukumi ir paraugi.</p>
 </div></section>
 
+<section class="band master" id="meistars"><div class="wrap">
+  <div class="mhead"><div><span class="it">Il maestro della bottega</span><h2>Meistara darbi</h2></div>
+  <div><p>Katrā īstā <em>bottegā</em> ir meistars. Mūsējais ir gleznotājs <strong>Artūrs Agadžanjans</strong>, mūsu skolotājs, pie kura mācāmies redzēt gaismu, krāsu un otas vēzienu. Viņš nāk no mākslinieku ģimenes ar bagātām tradīcijām, par kuru izdota pat grāmata. Viņa ainavās jūra elpo, pļavas zied un ziema mirdz: drosmīgi, sulīgi triepieni un dzīva gaisma.</p>
+  <p class="mnote">Visi šeit redzamie darbi ir meistara oriģināli, un visi ir pieejami. Par tiem sazinieties ar Artūru tieši: <a href="https://www.facebook.com/arturs.agadzanjans" target="_blank" rel="noopener">Facebook profilā</a> var redzēt arī citus viņa darbus.</p></div></div>
+  <div class="grid" data-m="ella" data-g="meistars"></div>
+</div></section>
+
 <section class="band order" id="pasutijumi"><div class="wrap ogrid">
   <div>
     <span class="it">Su commissione</span>
@@ -236,7 +254,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
      r: bildes proporcija platums/augstums
      h: 1–4 = vieta lielajā salona sienā augšā */
 const CONTACT = {"Tālrunis":"29225411","Instagram":"labottegadivita"};
-const AUTHORS = {vita:"Vita",amelia:"Amelia",emilia:"Emilia"};
+const AUTHORS = {arturs:"Artūrs Agadžanjans",vita:"Vita",amelia:"Amelia",emilia:"Emilia"};
 const WORKS = [
   {file:"images/ella/medus.jpg",title:"Medus vakars",m:"ella",a:"vita",t:"originals",s:"pieejams",r:"1006/1400",h:1},
   {file:"images/ella/venecija.jpg",title:"Venēcijas gondolas",m:"ella",a:"vita",t:"originals",s:"davinats_re",r:"1097/1330",h:3},
@@ -263,7 +281,18 @@ const WORKS = [
   {file:"images/akvarelis/vins.jpg",title:"Vīns divatā",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1073/1400"},
   {file:"images/akvarelis/vistinas.jpg",title:"Vistiņas atvaļinājumā",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1120/1023"},
   {file:"images/akvarelis/zelta-zivtina.jpg",title:"Zelta zivtiņa",m:"akvarelis",a:"emilia",t:"interpretacija",s:"pasutams",r:"738/978"},
-  {file:"images/akvarelis/pelite.jpg",title:"Pelīte uz sēnes",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1400/1257"}
+  {file:"images/akvarelis/pelite.jpg",title:"Pelīte uz sēnes",m:"akvarelis",a:"emilia",t:"reprodukcija",s:"kolekcija",r:"1400/1257"},
+  {file:"images/arturs/negaiss.jpg",title:"Negaiss pār laukiem",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1051/1400"},
+  {file:"images/arturs/magones-saulrieta.jpg",title:"Magones saulrietā",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1080/1362"},
+  {file:"images/arturs/vilnis.jpg",title:"Vilnis saulrietā",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1050/1400"},
+  {file:"images/arturs/ziemas-kresla.jpg",title:"Ziemas krēsla",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1050/1400"},
+  {file:"images/arturs/rudens-koki.jpg",title:"Rudens koki",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1167/1400"},
+  {file:"images/arturs/bura-vetra.jpg",title:"Bura vētrā",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1400/999"},
+  {file:"images/arturs/plavas-ziedi.jpg",title:"Vasaras pļava",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"990/1400"},
+  {file:"images/arturs/jura-vakara.jpg",title:"Jūra vakarā",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1400/977"},
+  {file:"images/arturs/zelta-koks.jpg",title:"Zelta koks pie ūdens",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1050/1400"},
+  {file:"images/arturs/ziemas-vakars.jpg",title:"Ziemas vakars",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1400/1155"},
+  {file:"images/arturs/zoss.jpg",title:"Zoss",m:"ella",g:"meistars",a:"arturs",t:"originals",s:"pieejams",r:"1050/1400"},
 ];
 /* ============================================================= */
 const T={originals:"Oriģināls",reprodukcija:"Reprodukcija",interpretacija:"Interpretācija"};
@@ -299,10 +328,11 @@ wall.innerHTML=hero.map(([w])=>`<div class="${frameCls(w.m)}" style="--r:${esc(w
 /* galleries */
 const order=[];
 document.querySelectorAll(".grid[data-m]").forEach(g=>{
-  const list=WORKS.map((w,i)=>[w,i]).filter(([w])=>w.m===g.dataset.m);
+  const list=WORKS.map((w,i)=>[w,i]).filter(([w])=>w.m===g.dataset.m&&(w.g||"")===(g.dataset.g||""));
   if(list.length%4&&!(list.length%3))g.classList.add("c3");
   g.innerHTML=list.map(([w,i])=>{const st=S[w.s]||S.pieejams;order.push(i);
     return `<button class="card" data-i="${i}"><div class="${frameCls(w.m)}" style="--r:${esc(w.r||"4/5")}"><div class="in"></div></div><div class="cap"><h3>${esc(w.title)}</h3><div class="meta">${esc(AUTHORS[w.a]||w.a)} · ${esc(w.tech?w.tech+" · ":"")}${esc(T[w.t]||"")}</div><span class="tag ${st[1]}">${st[0]}</span></div></button>`}).join("");
+  if(g.dataset.g==="meistars")g.insertAdjacentHTML("beforeend",`<a class="fbcard" href="https://www.facebook.com/arturs.agadzanjans" target="_blank" rel="noopener"><span class="fleuron">❦</span><b>Vairāk meistara darbu</b><span>Artūrs Agadžanjans Facebook →</span></a>`);
   g.querySelectorAll(".card").forEach(c=>fill(c.querySelector(".in"),WORKS[+c.dataset.i],+c.dataset.i));
 });
 if(WORKS.some(w=>w.file))document.getElementById("samplenote").remove();
