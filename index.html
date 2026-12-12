@@ -208,7 +208,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
     <span class="it">Su commissione</span>
     <h2>Uzgleznosim tieši Jums</h2>
     <hr class="rule">
-    <p>Ja kāds darbs jau atradis savas mājas, varam to uzgleznot vēlreiz. Vēl labāk: radīsim jaunu darbu pēc Jūsu idejas, fotogrāfijas vai sajūtas. Eļļā, pastelī vai akvarelī.</p>
+    <p>Ja kāds darbs jau atradis savas mājas, radīsim Jums līdzīgu darbu ar to pašu noskaņu. Vai arī radīsim pavisam jaunu darbu pēc Jūsu idejas, fotogrāfijas vai sajūtas. Eļļā, pastelī vai akvarelī.</p>
     <p class="more">Šeit redzama tikai neliela daļa mūsu darbu, lai parādītu, kādas tēmas gleznojam. Mums ir vēl daudz dažādu darbu: pastāstiet, kas Jūs interesē, un parādīsim, kas pieejams.</p>
     <ul class="ideas">
       <li>Ainava no mīļākā ceļojuma</li><li>Jūra, ūdens un gaisma</li>
@@ -249,7 +249,7 @@ dialog::backdrop{background:rgba(20,12,6,.88)}
      m: ella | pastelis | akvarelis
      a: vita | amelia | emilia
      t: originals | reprodukcija | interpretacija
-     s: pieejams | pasutams (pārdots, uzgleznosim vēlreiz) | kolekcija (nav pārdošanā) | pardots | davinats | davinats_re (dāvināts, uzgleznosim līdzīgu)
+     s: pieejams | pasutams (pārdots, radīsim līdzīgu darbu) | kolekcija (nav pārdošanā) | pardots | davinats | davinats_re (dāvināts, uzgleznosim līdzīgu)
      tech: tehnika, ja atšķiras no sadaļas (piem. "Guaša")
      r: bildes proporcija platums/augstums
      h: 1–4 = vieta lielajā salona sienā augšā */
@@ -297,7 +297,7 @@ const WORKS = [
 /* ============================================================= */
 const T={originals:"Oriģināls",reprodukcija:"Reprodukcija",interpretacija:"Interpretācija"};
 const M={ella:"Eļļa",pastelis:"Pastelis",akvarelis:"Akvarelis"};
-const S={pieejams:["Pieejams","ok"],pasutams:["Pārdots · uzgleznosim vēlreiz","re"],pardots:["Pārdots",""],davinats:["Dāvināts ar pateicību",""],davinats_re:["Dāvināts ar pateicību · uzgleznosim līdzīgu","re"],kolekcija:["Ģimenes kolekcija",""]};
+const S={pieejams:["Pieejams","ok"],pasutams:["Pārdots · radīsim līdzīgu darbu","re"],pardots:["Pārdots",""],davinats:["Dāvināts ar pateicību",""],davinats_re:["Dāvināts ar pateicību · radīsim līdzīgu darbu","re"],kolekcija:["Ģimenes kolekcija",""]};
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const PAL={
   ella:{sky:["#e6a85c","#f7dfae"],sun:"#fff0c4",h:["#9b6a32","#6f7a3a","#45512a"],c:"#1f2b16",o:1},
